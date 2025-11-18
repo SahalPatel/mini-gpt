@@ -12,9 +12,3 @@ Interactive geospatial visualizations using Folium and GeoPandas:
 Map of toll booths / transactions
 Route visualizations for individual FASTag IDs
 Plots with Matplotlib, Seaborn, and Plotly for exploration.
-Requirements : Primary Python libraries used in the notebook:
-pandas, numpy
-matplotlib, seaborn, plotly
-statsmodels (VIF & statistical checks)
-folium, geopandas, shapely (geospatial)
-scikit-learn (preprocessing / encoding)
